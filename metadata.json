@@ -1,0 +1,6 @@
+{
+  "name": "Remix: ReviewBoost AI",
+  "description": "Increase local business Google reviews instantly with smart dynamic QR codes, interactive landing pages, and AI-powered templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

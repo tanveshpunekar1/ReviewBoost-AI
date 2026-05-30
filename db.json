@@ -1,0 +1,3503 @@
+{
+  "users": [
+    {
+      "id": "us_demo_1",
+      "email": "owner@boost.ai",
+      "password": "password123",
+      "name": "Alex Mercer",
+      "plan": "PRO",
+      "subscriptionId": "sub_12345",
+      "stripeStatus": "active"
+    },
+    {
+      "id": "us_demo_free",
+      "email": "free@boost.ai",
+      "password": "password123",
+      "name": "Jane Smith",
+      "plan": "FREE",
+      "stripeStatus": "none"
+    },
+    {
+      "email": "doctor@medclinic.com",
+      "password": "demo mode",
+      "name": "doctor@medclinic.com",
+      "id": "us_1780040643088_35a91",
+      "plan": "PRO",
+      "subscriptionId": "sub_mock_1780041153147",
+      "stripeStatus": "active"
+    },
+    {
+      "email": "demo@clinic.com",
+      "password": "demo@clinic.com",
+      "name": "demo@clinic.com",
+      "id": "us_1780047489734_3qlls",
+      "plan": "FREE"
+    },
+    {
+      "id": "us_google_1780047825237_oxp28",
+      "email": "google.owner@reviewboost.ai",
+      "name": "Google Demo Owner",
+      "authProvider": "google",
+      "avatarUrl": "",
+      "plan": "FREE",
+      "stripeStatus": "none"
+    }
+  ],
+  "businesses": [
+    {
+      "id": "biz_demo_1",
+      "ownerId": "us_demo_1",
+      "name": "The Velvet Spoon Bistro",
+      "googleReviewLink": "https://g.page/r/velvet_spoon_bistro/review",
+      "category": "restaurant",
+      "welcomeMessage": "Thank you for dining with us! Share your wonderful experience to help others find our cozy spot.",
+      "themeColor": {
+        "primary": "#d97706",
+        "secondary": "#1e1b4b",
+        "background": "#fef3c7"
+      },
+      "logoUrl": "",
+      "enableNfc": true,
+      "enableWhatsApp": true,
+      "whatsAppPhone": "+15550199"
+    },
+    {
+      "id": "biz_demo_2",
+      "ownerId": "us_demo_1",
+      "name": "Peak Fitness Gym & Spa",
+      "googleReviewLink": "https://g.page/r/peak_fitness/review",
+      "category": "gym",
+      "welcomeMessage": "Crushed your workout? Let the community know how our equipment and personal trainers helped you today!",
+      "themeColor": {
+        "primary": "#dc2626",
+        "secondary": "#0f172a",
+        "background": "#f1f5f9"
+      },
+      "logoUrl": "",
+      "enableNfc": false,
+      "enableWhatsApp": false
+    },
+    {
+      "ownerId": "us_1780040643088_35a91",
+      "name": "matra",
+      "googleReviewLink": "https://www.google.com/search?gs_ssp=eJzj4tVP1zc0rEjJNrcsyy02YLRSNagwTkoxSTY0MjMyMkw1NDJIsTKoSDY3SjVNSU42sUgySksxTPHiyk0sKUpUSE5MSwUAdy4Thw&q=matra+cafe&oq=matra&gs_lcrp=EgZjaHJvbWUqEAgBEC4YrwEYxwEYsQMYgAQyBggAEEUYOTIQCAEQLhivARjHARixAxiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIKCAUQABixAxiABDIJCAYQABgKGIAEMg8IBxAuGAoYxwEY0QMYgAQyCQgIEAAYChiABDIHCAkQABiABNIBCDM0NDRqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&zx=1780040677582#lrd=0x3bd4c126221e120d:0xc72e5dcc48b2fd1d,3,,,,",
+      "category": "cafe",
+      "logoUrl": "",
+      "themeColor": {
+        "primary": "#6366f1",
+        "secondary": "#101827",
+        "background": "#f8fafc"
+      },
+      "welcomeMessage": "welcome matra",
+      "enableWhatsApp": true,
+      "whatsAppPhone": "",
+      "id": "biz_1780040730390_2pfrb",
+      "enableNfc": true
+    }
+  ],
+  "reviewTemplates": [
+    {
+      "id": "temp_rs_1",
+      "businessId": "biz_demo_1",
+      "style": "premium",
+      "language": "en",
+      "text": "The Velvet Spoon Bistro exceeded expectations! The truffle pasta had perfect richness, and the cozy candlelight ambiance was incredible. Top-tier service!",
+      "clicks": 145
+    },
+    {
+      "id": "temp_rs_2",
+      "businessId": "biz_demo_1",
+      "style": "funny",
+      "language": "en",
+      "text": "Still thinking about that garlic butter bread... Honestly, is it legal for food to taste this good? Staff was super sweet and didn't judge my third helping.",
+      "clicks": 182
+    },
+    {
+      "id": "temp_rs_3",
+      "businessId": "biz_demo_1",
+      "style": "genz",
+      "language": "en",
+      "text": "Vibe check passed completely ✨ Velvet Spoon served absolute 10/10 flavor. Highly recommend the mocktails, they are actually so aesthetic! 🔥",
+      "clicks": 98
+    },
+    {
+      "id": "temp_rs_4",
+      "businessId": "biz_demo_1",
+      "style": "emotional",
+      "language": "hi",
+      "text": "द वेलवेट स्पून में खाना बहुत ही स्वादिष्ट था! यहाँ के स्टाफ का व्यवहार बहुत प्यारा है और खाना घर जैसा स्वाद देता है। अवश्य पधारें! ❤️",
+      "clicks": 65
+    },
+    {
+      "id": "temp_rs_5",
+      "businessId": "biz_demo_1",
+      "style": "short",
+      "language": "mr",
+      "text": "द वेलवेट स्पूनचे जेवण अत्यंत चविष्ट आणि उत्कृष्ट सेवा! वातावरण खूप सुंदर आहे. ५ स्टार! ⭐⭐⭐⭐⭐",
+      "clicks": 42
+    },
+    {
+      "id": "temp_gym_1",
+      "businessId": "biz_demo_2",
+      "style": "luxury",
+      "language": "en",
+      "text": "World-class fitness facility! The premium spa amenities and spotless strength zones make Peak Fitness a daily luxury. Highly skilled wellness coaching.",
+      "clicks": 82
+    },
+    {
+      "id": "temp_gym_2",
+      "businessId": "biz_demo_2",
+      "style": "short",
+      "language": "en",
+      "text": "Amazing gym space! High-tech equipment, spotless showers, and incredibly supportive coaches. Best gym in town!",
+      "clicks": 120
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "Awesome food! Super fast service and nice cozy ambiance. 10/10!",
+      "style": "short",
+      "language": "en",
+      "id": "temp_1780040730395_c5xny",
+      "clicks": 1
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "शानदार वातावरण और स्वादिष्ट भोजन। पारिवारिक भोज के लिए सर्वोत्तम विकल्प।",
+      "style": "premium",
+      "language": "hi",
+      "id": "temp_1780040730398_vwmdm",
+      "clicks": 0
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "मस्त वाइब आणि एकदम राडा टेस्ट! नक्की भेट द्या! 🔥",
+      "style": "genz",
+      "language": "mr",
+      "id": "temp_1780040730401_5ogpe",
+      "clicks": 0
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "Awesome food! Super fast service and nice cozy ambiance. 10/10!",
+      "style": "short",
+      "language": "en",
+      "id": "temp_1780041158128_6muvl",
+      "clicks": 0
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "उत्कृष्ठ भोजन और अद्वितीय सेवा स्तर। यहाँ की प्रत्येक डिश अपने आप में नायाब स्वाद रखती है।",
+      "style": "premium",
+      "language": "hi",
+      "id": "temp_1780041158134_ktljv",
+      "clicks": 0
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "काय तो लुक, काय ती चव! एकदम कडक जेवण आहे भावा ✨🤞",
+      "style": "genz",
+      "language": "mr",
+      "id": "temp_1780041158141_042s3",
+      "clicks": 0
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "Awesome food! Super fast service and nice cozy ambiance. 10/10!",
+      "style": "short",
+      "language": "en",
+      "id": "temp_1780041159911_rhmnh",
+      "clicks": 0
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "उत्कृष्ठ भोजन और अद्वितीय सेवा स्तर। यहाँ की प्रत्येक डिश अपने आप में नायाब स्वाद रखती है।",
+      "style": "premium",
+      "language": "hi",
+      "id": "temp_1780041159917_tj7ty",
+      "clicks": 0
+    },
+    {
+      "businessId": "biz_1780040730390_2pfrb",
+      "text": "काय तो लुक, काय ती चव! एकदम कडक जेवण आहे भावा ✨🤞",
+      "style": "genz",
+      "language": "mr",
+      "id": "temp_1780041159920_bhi5v",
+      "clicks": 0
+    }
+  ],
+  "analytics": [
+    {
+      "id": "an_scan_0",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-27T08:21:28.855Z"
+    },
+    {
+      "id": "an_scan_1",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-27T06:07:28.856Z"
+    },
+    {
+      "id": "an_scan_2",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-27T06:22:28.856Z"
+    },
+    {
+      "id": "an_scan_3",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-27T06:39:28.856Z"
+    },
+    {
+      "id": "an_scan_4",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-27T06:28:28.856Z"
+    },
+    {
+      "id": "an_scan_5",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-27T07:13:28.856Z"
+    },
+    {
+      "id": "an_scan_6",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-26T08:39:28.856Z"
+    },
+    {
+      "id": "an_scan_7",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-26T13:25:28.856Z"
+    },
+    {
+      "id": "an_scan_8",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-26T13:19:28.856Z"
+    },
+    {
+      "id": "an_scan_9",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-26T10:55:28.856Z"
+    },
+    {
+      "id": "an_scan_10",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-26T13:28:28.856Z"
+    },
+    {
+      "id": "an_scan_11",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-26T10:23:28.856Z"
+    },
+    {
+      "id": "an_scan_12",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-25T09:36:28.856Z"
+    },
+    {
+      "id": "an_scan_13",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-25T14:54:28.856Z"
+    },
+    {
+      "id": "an_scan_14",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-25T12:24:28.856Z"
+    },
+    {
+      "id": "an_scan_15",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-25T07:11:28.856Z"
+    },
+    {
+      "id": "an_scan_16",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-25T07:49:28.856Z"
+    },
+    {
+      "id": "an_scan_17",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-25T15:24:28.856Z"
+    },
+    {
+      "id": "an_scan_18",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T11:53:28.856Z"
+    },
+    {
+      "id": "an_scan_19",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-24T07:35:28.856Z"
+    },
+    {
+      "id": "an_scan_20",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T13:21:28.856Z"
+    },
+    {
+      "id": "an_scan_21",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T11:14:28.856Z"
+    },
+    {
+      "id": "an_scan_22",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-24T13:28:28.856Z"
+    },
+    {
+      "id": "an_scan_23",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T04:55:28.856Z"
+    },
+    {
+      "id": "an_scan_24",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-23T08:06:28.856Z"
+    },
+    {
+      "id": "an_scan_25",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-23T14:43:28.856Z"
+    },
+    {
+      "id": "an_scan_26",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-23T04:13:28.856Z"
+    },
+    {
+      "id": "an_scan_27",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-23T04:41:28.856Z"
+    },
+    {
+      "id": "an_scan_28",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-23T03:38:28.856Z"
+    },
+    {
+      "id": "an_scan_29",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-23T04:13:28.856Z"
+    },
+    {
+      "id": "an_scan_30",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-22T11:39:28.856Z"
+    },
+    {
+      "id": "an_scan_31",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-22T05:39:28.856Z"
+    },
+    {
+      "id": "an_scan_32",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T11:35:28.856Z"
+    },
+    {
+      "id": "an_scan_33",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T12:50:28.856Z"
+    },
+    {
+      "id": "an_scan_34",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T12:12:28.856Z"
+    },
+    {
+      "id": "an_scan_35",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T14:35:28.856Z"
+    },
+    {
+      "id": "an_scan_36",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-21T04:02:28.856Z"
+    },
+    {
+      "id": "an_scan_37",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-21T10:35:28.856Z"
+    },
+    {
+      "id": "an_scan_38",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-21T13:47:28.856Z"
+    },
+    {
+      "id": "an_scan_39",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-21T10:49:28.856Z"
+    },
+    {
+      "id": "an_scan_40",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-21T09:47:28.856Z"
+    },
+    {
+      "id": "an_scan_41",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-21T12:44:28.856Z"
+    },
+    {
+      "id": "an_scan_42",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-20T06:17:28.856Z"
+    },
+    {
+      "id": "an_scan_43",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-20T10:53:28.856Z"
+    },
+    {
+      "id": "an_scan_44",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-20T09:18:28.856Z"
+    },
+    {
+      "id": "an_scan_45",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-20T07:14:28.856Z"
+    },
+    {
+      "id": "an_scan_46",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-20T14:51:28.856Z"
+    },
+    {
+      "id": "an_scan_47",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-20T09:50:28.856Z"
+    },
+    {
+      "id": "an_scan_48",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-19T07:20:28.856Z"
+    },
+    {
+      "id": "an_scan_49",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-19T11:02:28.856Z"
+    },
+    {
+      "id": "an_scan_50",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-19T09:18:28.856Z"
+    },
+    {
+      "id": "an_scan_51",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-19T09:09:28.856Z"
+    },
+    {
+      "id": "an_scan_52",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-19T11:26:28.856Z"
+    },
+    {
+      "id": "an_scan_53",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-19T13:35:28.856Z"
+    },
+    {
+      "id": "an_scan_54",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T14:24:28.856Z"
+    },
+    {
+      "id": "an_scan_55",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T13:07:28.856Z"
+    },
+    {
+      "id": "an_scan_56",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T05:58:28.856Z"
+    },
+    {
+      "id": "an_scan_57",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-18T06:24:28.856Z"
+    },
+    {
+      "id": "an_scan_58",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-18T14:03:28.856Z"
+    },
+    {
+      "id": "an_scan_59",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-18T13:12:28.856Z"
+    },
+    {
+      "id": "an_scan_60",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-17T11:32:28.856Z"
+    },
+    {
+      "id": "an_scan_61",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-17T11:19:28.856Z"
+    },
+    {
+      "id": "an_scan_62",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-17T13:13:28.856Z"
+    },
+    {
+      "id": "an_scan_63",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T05:05:28.856Z"
+    },
+    {
+      "id": "an_scan_64",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-17T13:19:28.856Z"
+    },
+    {
+      "id": "an_scan_65",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T15:03:28.856Z"
+    },
+    {
+      "id": "an_scan_66",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T07:45:28.856Z"
+    },
+    {
+      "id": "an_scan_67",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T04:21:28.856Z"
+    },
+    {
+      "id": "an_scan_68",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T11:35:28.856Z"
+    },
+    {
+      "id": "an_scan_69",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T08:33:28.856Z"
+    },
+    {
+      "id": "an_scan_70",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T12:01:28.856Z"
+    },
+    {
+      "id": "an_scan_71",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T10:50:28.856Z"
+    },
+    {
+      "id": "an_scan_72",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T05:39:28.856Z"
+    },
+    {
+      "id": "an_scan_73",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T09:02:28.856Z"
+    },
+    {
+      "id": "an_scan_74",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T05:13:28.856Z"
+    },
+    {
+      "id": "an_scan_75",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T05:39:28.856Z"
+    },
+    {
+      "id": "an_scan_76",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-15T11:07:28.856Z"
+    },
+    {
+      "id": "an_scan_77",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T07:46:28.856Z"
+    },
+    {
+      "id": "an_scan_78",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-14T08:19:28.856Z"
+    },
+    {
+      "id": "an_scan_79",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-14T12:03:28.856Z"
+    },
+    {
+      "id": "an_scan_80",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-14T04:35:28.856Z"
+    },
+    {
+      "id": "an_scan_81",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-14T08:59:28.856Z"
+    },
+    {
+      "id": "an_scan_82",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-14T05:59:28.856Z"
+    },
+    {
+      "id": "an_scan_83",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-14T06:45:28.856Z"
+    },
+    {
+      "id": "an_scan_84",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "tablet",
+      "createdAt": "2026-05-13T11:59:28.856Z"
+    },
+    {
+      "id": "an_scan_85",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-13T13:46:28.856Z"
+    },
+    {
+      "id": "an_scan_86",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-13T10:22:28.856Z"
+    },
+    {
+      "id": "an_scan_87",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-13T12:42:28.856Z"
+    },
+    {
+      "id": "an_scan_88",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-13T09:03:28.856Z"
+    },
+    {
+      "id": "an_scan_89",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-13T09:40:28.856Z"
+    },
+    {
+      "id": "an_click_0",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "tablet",
+      "createdAt": "2026-05-27T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_1",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "tablet",
+      "createdAt": "2026-05-27T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_2",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "mobile",
+      "createdAt": "2026-05-27T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_3",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "desktop",
+      "createdAt": "2026-05-27T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_4",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "tablet",
+      "createdAt": "2026-05-26T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_5",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "desktop",
+      "createdAt": "2026-05-26T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_6",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "desktop",
+      "createdAt": "2026-05-26T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_7",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "mobile",
+      "createdAt": "2026-05-26T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_8",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "desktop",
+      "createdAt": "2026-05-25T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_9",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-25T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_10",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-25T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_11",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "desktop",
+      "createdAt": "2026-05-25T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_12",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_13",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "desktop",
+      "createdAt": "2026-05-24T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_14",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "tablet",
+      "createdAt": "2026-05-24T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_15",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_16",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "tablet",
+      "createdAt": "2026-05-23T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_17",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "desktop",
+      "createdAt": "2026-05-23T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_18",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "tablet",
+      "createdAt": "2026-05-23T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_19",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "tablet",
+      "createdAt": "2026-05-23T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_20",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "desktop",
+      "createdAt": "2026-05-22T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_21",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_22",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_23",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_24",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "tablet",
+      "createdAt": "2026-05-21T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_25",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-21T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_26",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "desktop",
+      "createdAt": "2026-05-21T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_27",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-21T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_28",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-20T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_29",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-20T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_30",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "tablet",
+      "createdAt": "2026-05-20T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_31",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-20T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_32",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "mobile",
+      "createdAt": "2026-05-19T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_33",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "tablet",
+      "createdAt": "2026-05-19T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_34",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "desktop",
+      "createdAt": "2026-05-19T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_35",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "desktop",
+      "createdAt": "2026-05-19T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_36",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "tablet",
+      "createdAt": "2026-05-18T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_37",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_38",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_39",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_40",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_41",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_42",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_43",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_44",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T10:22:28.856Z"
+    },
+    {
+      "id": "an_click_45",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "tablet",
+      "createdAt": "2026-05-16T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_46",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "desktop",
+      "createdAt": "2026-05-16T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_47",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "desktop",
+      "createdAt": "2026-05-16T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_48",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_49",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "tablet",
+      "createdAt": "2026-05-15T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_50",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_51",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_52",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "desktop",
+      "createdAt": "2026-05-14T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_53",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-14T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_54",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "desktop",
+      "createdAt": "2026-05-14T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_55",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "mobile",
+      "createdAt": "2026-05-14T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_56",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "mobile",
+      "createdAt": "2026-05-13T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_57",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "desktop",
+      "createdAt": "2026-05-13T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_58",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "tablet",
+      "createdAt": "2026-05-13T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_59",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_3",
+      "platform": "tablet",
+      "createdAt": "2026-05-13T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_60",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "desktop",
+      "createdAt": "2026-05-12T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_61",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_4",
+      "platform": "desktop",
+      "createdAt": "2026-05-12T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_62",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "tablet",
+      "createdAt": "2026-05-12T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_63",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_2",
+      "platform": "tablet",
+      "createdAt": "2026-05-12T10:22:28.857Z"
+    },
+    {
+      "id": "an_click_64",
+      "businessId": "biz_demo_1",
+      "type": "click",
+      "templateId": "temp_rs_1",
+      "platform": "mobile",
+      "createdAt": "2026-05-11T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_0",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-27T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_1",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-27T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_2",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-26T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_3",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-26T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_4",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-25T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_5",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-25T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_6",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_7",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-24T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_8",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-23T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_9",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-23T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_10",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_11",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-22T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_12",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-21T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_13",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-21T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_14",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-20T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_15",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-20T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_16",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-19T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_17",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-19T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_18",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_19",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-18T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_20",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_21",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-17T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_22",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_23",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-16T10:22:28.857Z"
+    },
+    {
+      "id": "an_gym_scan_24",
+      "businessId": "biz_demo_2",
+      "type": "scan",
+      "platform": "mobile",
+      "createdAt": "2026-05-15T10:22:28.857Z"
+    },
+    {
+      "id": "ev_1779877554450_1auif",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-27T10:25:54.450Z"
+    },
+    {
+      "id": "ev_1779877554452_wbv3k",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-27T10:25:54.452Z"
+    },
+    {
+      "id": "ev_1779877570538_ktpmy",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-27T10:26:10.538Z"
+    },
+    {
+      "id": "ev_1779877570542_4exk7",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-27T10:26:10.542Z"
+    },
+    {
+      "id": "ev_1780040605794_o3zpw",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:25.794Z"
+    },
+    {
+      "id": "ev_1780040605796_bnenu",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:25.796Z"
+    },
+    {
+      "id": "ev_1780040606397_0kj37",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:26.397Z"
+    },
+    {
+      "id": "ev_1780040606405_m0s0d",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:26.405Z"
+    },
+    {
+      "id": "ev_1780040606930_k85ms",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:26.930Z"
+    },
+    {
+      "id": "ev_1780040606933_0winc",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:26.933Z"
+    },
+    {
+      "id": "ev_1780040607631_52e7c",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:27.631Z"
+    },
+    {
+      "id": "ev_1780040607635_jv1oc",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:27.635Z"
+    },
+    {
+      "id": "ev_1780040608301_jyf3d",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:28.301Z"
+    },
+    {
+      "id": "ev_1780040608305_zjwan",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:28.305Z"
+    },
+    {
+      "id": "ev_1780040608935_sawxx",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:28.935Z"
+    },
+    {
+      "id": "ev_1780040608938_6sd7l",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:28.938Z"
+    },
+    {
+      "id": "ev_1780040609500_ybcfy",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:29.500Z"
+    },
+    {
+      "id": "ev_1780040609504_w6ujj",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:29.504Z"
+    },
+    {
+      "id": "ev_1780040610030_s2zod",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:30.030Z"
+    },
+    {
+      "id": "ev_1780040610032_jar4h",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:30.033Z"
+    },
+    {
+      "id": "ev_1780040610525_nlbmg",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:30.525Z"
+    },
+    {
+      "id": "ev_1780040610528_a9y0n",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:30.528Z"
+    },
+    {
+      "id": "ev_1780040611003_47mlv",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:31.003Z"
+    },
+    {
+      "id": "ev_1780040611006_huzjb",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:31.006Z"
+    },
+    {
+      "id": "ev_1780040611466_7o1i5",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:31.466Z"
+    },
+    {
+      "id": "ev_1780040611468_9wsp5",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:31.468Z"
+    },
+    {
+      "id": "ev_1780040612014_0acq0",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:32.014Z"
+    },
+    {
+      "id": "ev_1780040612016_oc8ds",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:32.016Z"
+    },
+    {
+      "id": "ev_1780040612580_1778o",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:32.580Z"
+    },
+    {
+      "id": "ev_1780040612584_qvan5",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:32.584Z"
+    },
+    {
+      "id": "ev_1780040613118_ysqlm",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:33.118Z"
+    },
+    {
+      "id": "ev_1780040613122_eaqa8",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:33.122Z"
+    },
+    {
+      "id": "ev_1780040613622_ysmdg",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:33.622Z"
+    },
+    {
+      "id": "ev_1780040613625_6sso5",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:33.625Z"
+    },
+    {
+      "id": "ev_1780040614122_at8qh",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:34.122Z"
+    },
+    {
+      "id": "ev_1780040614125_wpldm",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:34.125Z"
+    },
+    {
+      "id": "ev_1780040614887_v8377",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:34.887Z"
+    },
+    {
+      "id": "ev_1780040614891_lxglb",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:34.891Z"
+    },
+    {
+      "id": "ev_1780040615538_tnti6",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:35.538Z"
+    },
+    {
+      "id": "ev_1780040615542_e89tm",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:35.542Z"
+    },
+    {
+      "id": "ev_1780040616174_nvge4",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:36.174Z"
+    },
+    {
+      "id": "ev_1780040616177_voeas",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:36.177Z"
+    },
+    {
+      "id": "ev_1780040616635_br94w",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:36.635Z"
+    },
+    {
+      "id": "ev_1780040616637_audl8",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:36.637Z"
+    },
+    {
+      "id": "ev_1780040617120_1grsj",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:37.120Z"
+    },
+    {
+      "id": "ev_1780040617123_w4bzd",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:37.123Z"
+    },
+    {
+      "id": "ev_1780040617629_q4d3f",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:37.629Z"
+    },
+    {
+      "id": "ev_1780040617632_utmwo",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:37.632Z"
+    },
+    {
+      "id": "ev_1780040618031_nkjcv",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:38.031Z"
+    },
+    {
+      "id": "ev_1780040618033_32b6i",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:38.033Z"
+    },
+    {
+      "id": "ev_1780040618413_5ahh5",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:38.413Z"
+    },
+    {
+      "id": "ev_1780040618414_gq1r3",
+      "businessId": "biz_demo_1",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:43:38.414Z"
+    },
+    {
+      "id": "ev_1780040735623_irjbp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:35.623Z"
+    },
+    {
+      "id": "ev_1780040735626_o92as",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:35.626Z"
+    },
+    {
+      "id": "ev_1780040735858_829vp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:35.858Z"
+    },
+    {
+      "id": "ev_1780040735863_vee06",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:35.863Z"
+    },
+    {
+      "id": "ev_1780040736020_uvllw",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.020Z"
+    },
+    {
+      "id": "ev_1780040736023_khde5",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.023Z"
+    },
+    {
+      "id": "ev_1780040736206_1cp2u",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.206Z"
+    },
+    {
+      "id": "ev_1780040736211_d54vc",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.211Z"
+    },
+    {
+      "id": "ev_1780040736370_77z03",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.370Z"
+    },
+    {
+      "id": "ev_1780040736372_bxrl1",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.372Z"
+    },
+    {
+      "id": "ev_1780040736551_0t2cd",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.551Z"
+    },
+    {
+      "id": "ev_1780040736556_8dr45",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.556Z"
+    },
+    {
+      "id": "ev_1780040736718_x1lh1",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.718Z"
+    },
+    {
+      "id": "ev_1780040736721_l3ucc",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.721Z"
+    },
+    {
+      "id": "ev_1780040736866_7jxjq",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.866Z"
+    },
+    {
+      "id": "ev_1780040736872_aq4n0",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:36.872Z"
+    },
+    {
+      "id": "ev_1780040737036_6j0p0",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.036Z"
+    },
+    {
+      "id": "ev_1780040737038_s2z2w",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.038Z"
+    },
+    {
+      "id": "ev_1780040737183_iwz4o",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.183Z"
+    },
+    {
+      "id": "ev_1780040737185_epv0j",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.185Z"
+    },
+    {
+      "id": "ev_1780040737330_y7iv6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.330Z"
+    },
+    {
+      "id": "ev_1780040737332_b713h",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.332Z"
+    },
+    {
+      "id": "ev_1780040737506_5qy6m",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.506Z"
+    },
+    {
+      "id": "ev_1780040737517_18dlj",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.517Z"
+    },
+    {
+      "id": "ev_1780040737719_vdqt6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.719Z"
+    },
+    {
+      "id": "ev_1780040737722_7gxa5",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.722Z"
+    },
+    {
+      "id": "ev_1780040737912_7n4u5",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.912Z"
+    },
+    {
+      "id": "ev_1780040737915_1d0k2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:37.915Z"
+    },
+    {
+      "id": "ev_1780040738094_m7l1p",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.094Z"
+    },
+    {
+      "id": "ev_1780040738105_tqgtd",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.105Z"
+    },
+    {
+      "id": "ev_1780040738334_xcmhp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.334Z"
+    },
+    {
+      "id": "ev_1780040738337_macax",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.337Z"
+    },
+    {
+      "id": "ev_1780040738494_3flyy",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.494Z"
+    },
+    {
+      "id": "ev_1780040738496_ngi29",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.496Z"
+    },
+    {
+      "id": "ev_1780040738662_0o3rs",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.662Z"
+    },
+    {
+      "id": "ev_1780040738664_wbhbj",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.664Z"
+    },
+    {
+      "id": "ev_1780040738839_uwnz2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.839Z"
+    },
+    {
+      "id": "ev_1780040738850_ugc0b",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:38.850Z"
+    },
+    {
+      "id": "ev_1780040739038_ms40b",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.038Z"
+    },
+    {
+      "id": "ev_1780040739042_7dh44",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.042Z"
+    },
+    {
+      "id": "ev_1780040739208_u6pab",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.209Z"
+    },
+    {
+      "id": "ev_1780040739211_cbqdc",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.211Z"
+    },
+    {
+      "id": "ev_1780040739387_tv7tj",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.387Z"
+    },
+    {
+      "id": "ev_1780040739398_4wwn4",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.398Z"
+    },
+    {
+      "id": "ev_1780040739572_3v9vr",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.572Z"
+    },
+    {
+      "id": "ev_1780040739575_r5wm8",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.575Z"
+    },
+    {
+      "id": "ev_1780040739733_jfk8t",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.733Z"
+    },
+    {
+      "id": "ev_1780040739736_hmi2i",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.736Z"
+    },
+    {
+      "id": "ev_1780040739884_wjmdl",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.884Z"
+    },
+    {
+      "id": "ev_1780040739885_z6yy8",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:39.885Z"
+    },
+    {
+      "id": "ev_1780040740031_s89m9",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.031Z"
+    },
+    {
+      "id": "ev_1780040740042_eknfd",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.042Z"
+    },
+    {
+      "id": "ev_1780040740214_bnatp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.214Z"
+    },
+    {
+      "id": "ev_1780040740218_vwd76",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.218Z"
+    },
+    {
+      "id": "ev_1780040740395_4c92x",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.395Z"
+    },
+    {
+      "id": "ev_1780040740399_qo98o",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.399Z"
+    },
+    {
+      "id": "ev_1780040740560_k4oj4",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.560Z"
+    },
+    {
+      "id": "ev_1780040740571_j1tpf",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.571Z"
+    },
+    {
+      "id": "ev_1780040740746_mz6j1",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.746Z"
+    },
+    {
+      "id": "ev_1780040740748_6a3oi",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.748Z"
+    },
+    {
+      "id": "ev_1780040740912_zklfr",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.912Z"
+    },
+    {
+      "id": "ev_1780040740915_52dj6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:40.915Z"
+    },
+    {
+      "id": "ev_1780040741073_trlql",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.073Z"
+    },
+    {
+      "id": "ev_1780040741076_3fysl",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.076Z"
+    },
+    {
+      "id": "ev_1780040741240_xzeoc",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.240Z"
+    },
+    {
+      "id": "ev_1780040741252_mouto",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.252Z"
+    },
+    {
+      "id": "ev_1780040741419_2aaqq",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.419Z"
+    },
+    {
+      "id": "ev_1780040741422_mibth",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.422Z"
+    },
+    {
+      "id": "ev_1780040741599_hiyqn",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.599Z"
+    },
+    {
+      "id": "ev_1780040741605_edrgk",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.605Z"
+    },
+    {
+      "id": "ev_1780040741783_6pefp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.783Z"
+    },
+    {
+      "id": "ev_1780040741796_axgpx",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.796Z"
+    },
+    {
+      "id": "ev_1780040741974_ayl3m",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.974Z"
+    },
+    {
+      "id": "ev_1780040741977_1y9ip",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:41.977Z"
+    },
+    {
+      "id": "ev_1780040742157_7b3y3",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:42.157Z"
+    },
+    {
+      "id": "ev_1780040742161_c23mm",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:42.161Z"
+    },
+    {
+      "id": "ev_1780040742425_w1ssn",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:42.425Z"
+    },
+    {
+      "id": "ev_1780040742427_dk4l2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:42.427Z"
+    },
+    {
+      "id": "ev_1780040742683_gy0i2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:42.684Z"
+    },
+    {
+      "id": "ev_1780040742690_t13p0",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:42.690Z"
+    },
+    {
+      "id": "ev_1780040743661_0tm2t",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:43.661Z"
+    },
+    {
+      "id": "ev_1780040743663_vasmo",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:43.663Z"
+    },
+    {
+      "id": "ev_1780040744654_1q7tw",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:44.654Z"
+    },
+    {
+      "id": "ev_1780040744655_oalix",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:44.655Z"
+    },
+    {
+      "id": "ev_1780040745667_fdcg0",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:45.667Z"
+    },
+    {
+      "id": "ev_1780040745669_ccwgn",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:45.669Z"
+    },
+    {
+      "id": "ev_1780040746647_qm00u",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:46.647Z"
+    },
+    {
+      "id": "ev_1780040746648_gom21",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:46.648Z"
+    },
+    {
+      "id": "ev_1780040747651_a636f",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:47.651Z"
+    },
+    {
+      "id": "ev_1780040747653_o6w0t",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:47.653Z"
+    },
+    {
+      "id": "ev_1780040748657_kk2f9",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:48.657Z"
+    },
+    {
+      "id": "ev_1780040748660_il0en",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:48.660Z"
+    },
+    {
+      "id": "ev_1780040749655_08lh6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:49.655Z"
+    },
+    {
+      "id": "ev_1780040749658_1qv1z",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:49.658Z"
+    },
+    {
+      "id": "ev_1780040750651_slm4d",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:50.651Z"
+    },
+    {
+      "id": "ev_1780040750653_2r8uu",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:50.653Z"
+    },
+    {
+      "id": "ev_1780040751675_oj4ve",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:51.675Z"
+    },
+    {
+      "id": "ev_1780040751676_uh7o3",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:51.676Z"
+    },
+    {
+      "id": "ev_1780040752651_py0a8",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:52.651Z"
+    },
+    {
+      "id": "ev_1780040752654_941bq",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:52.654Z"
+    },
+    {
+      "id": "ev_1780040753689_az3jg",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:53.689Z"
+    },
+    {
+      "id": "ev_1780040753691_xciel",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:53.691Z"
+    },
+    {
+      "id": "ev_1780040754656_gpnj0",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:54.656Z"
+    },
+    {
+      "id": "ev_1780040754660_zao1u",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:54.660Z"
+    },
+    {
+      "id": "ev_1780040755651_19xxu",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:55.651Z"
+    },
+    {
+      "id": "ev_1780040755654_d7emg",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:55.654Z"
+    },
+    {
+      "id": "ev_1780040756639_zu2qv",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:56.639Z"
+    },
+    {
+      "id": "ev_1780040756641_hg3e9",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:56.641Z"
+    },
+    {
+      "id": "ev_1780040757652_lihkb",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:57.652Z"
+    },
+    {
+      "id": "ev_1780040757653_4iqat",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:57.653Z"
+    },
+    {
+      "id": "ev_1780040758651_i2lu1",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:58.651Z"
+    },
+    {
+      "id": "ev_1780040758653_5v2lu",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:58.653Z"
+    },
+    {
+      "id": "ev_1780040759633_5q06m",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:59.633Z"
+    },
+    {
+      "id": "ev_1780040759635_xec82",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:45:59.635Z"
+    },
+    {
+      "id": "ev_1780040760667_htdbu",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:00.667Z"
+    },
+    {
+      "id": "ev_1780040760668_2cvsk",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:00.668Z"
+    },
+    {
+      "id": "ev_1780040761638_dhqku",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:01.638Z"
+    },
+    {
+      "id": "ev_1780040761639_yc9ft",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:01.639Z"
+    },
+    {
+      "id": "ev_1780040762662_hcg85",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:02.662Z"
+    },
+    {
+      "id": "ev_1780040762664_acyox",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:02.664Z"
+    },
+    {
+      "id": "ev_1780040763641_g31xo",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:03.641Z"
+    },
+    {
+      "id": "ev_1780040763643_y8x2q",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:03.643Z"
+    },
+    {
+      "id": "ev_1780040764247_xw0c7",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.247Z"
+    },
+    {
+      "id": "ev_1780040764250_zu1u3",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.250Z"
+    },
+    {
+      "id": "ev_1780040764391_k3mif",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.391Z"
+    },
+    {
+      "id": "ev_1780040764393_di30j",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.393Z"
+    },
+    {
+      "id": "ev_1780040764552_lhe1s",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.552Z"
+    },
+    {
+      "id": "ev_1780040764556_d2j5i",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.556Z"
+    },
+    {
+      "id": "ev_1780040764722_iu78s",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.723Z"
+    },
+    {
+      "id": "ev_1780040764725_aepsu",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.725Z"
+    },
+    {
+      "id": "ev_1780040764884_pqxn0",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.884Z"
+    },
+    {
+      "id": "ev_1780040764888_ocqvt",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:04.888Z"
+    },
+    {
+      "id": "ev_1780040765055_slbh5",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.055Z"
+    },
+    {
+      "id": "ev_1780040765057_wqnq6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.057Z"
+    },
+    {
+      "id": "ev_1780040765210_t5fyz",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.210Z"
+    },
+    {
+      "id": "ev_1780040765214_wbjax",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.215Z"
+    },
+    {
+      "id": "ev_1780040765385_vxee2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.385Z"
+    },
+    {
+      "id": "ev_1780040765388_03oys",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.388Z"
+    },
+    {
+      "id": "ev_1780040765612_n1n3k",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.612Z"
+    },
+    {
+      "id": "ev_1780040765616_0eeos",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:05.616Z"
+    },
+    {
+      "id": "ev_1780040766689_vqu0d",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:06.689Z"
+    },
+    {
+      "id": "ev_1780040766693_1p0we",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:06.693Z"
+    },
+    {
+      "id": "ev_1780040767674_vdvkt",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:07.674Z"
+    },
+    {
+      "id": "ev_1780040767675_0kidj",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:07.675Z"
+    },
+    {
+      "id": "ev_1780040768645_0ri2k",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:08.645Z"
+    },
+    {
+      "id": "ev_1780040768647_ampgv",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:08.647Z"
+    },
+    {
+      "id": "ev_1780040769650_zikmg",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:09.650Z"
+    },
+    {
+      "id": "ev_1780040769652_ambjn",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:09.652Z"
+    },
+    {
+      "id": "ev_1780040770643_ctn4k",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:10.643Z"
+    },
+    {
+      "id": "ev_1780040770645_nsqn2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:10.645Z"
+    },
+    {
+      "id": "ev_1780040771646_zqvnv",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:11.646Z"
+    },
+    {
+      "id": "ev_1780040771648_phomk",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:11.648Z"
+    },
+    {
+      "id": "ev_1780040772642_upvv7",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:12.642Z"
+    },
+    {
+      "id": "ev_1780040772643_z58po",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:12.643Z"
+    },
+    {
+      "id": "ev_1780040773643_1h5ru",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:13.643Z"
+    },
+    {
+      "id": "ev_1780040773646_c8ffb",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:13.646Z"
+    },
+    {
+      "id": "ev_1780040774640_jsm6e",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:14.640Z"
+    },
+    {
+      "id": "ev_1780040774641_0732j",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:14.641Z"
+    },
+    {
+      "id": "ev_1780040775641_7zz1o",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:15.641Z"
+    },
+    {
+      "id": "ev_1780040775643_neson",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:15.643Z"
+    },
+    {
+      "id": "ev_1780040776678_5o3ko",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:16.678Z"
+    },
+    {
+      "id": "ev_1780040776681_rz2uq",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:16.681Z"
+    },
+    {
+      "id": "ev_1780040777650_6lhf3",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:17.650Z"
+    },
+    {
+      "id": "ev_1780040777652_vrzuf",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:17.652Z"
+    },
+    {
+      "id": "ev_1780040778653_uc669",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:18.653Z"
+    },
+    {
+      "id": "ev_1780040778655_oy7cf",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:18.655Z"
+    },
+    {
+      "id": "ev_1780040779645_mhdy3",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:19.645Z"
+    },
+    {
+      "id": "ev_1780040779647_siomw",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:19.647Z"
+    },
+    {
+      "id": "ev_1780040780641_e4mo4",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:20.641Z"
+    },
+    {
+      "id": "ev_1780040780642_uozuw",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:20.643Z"
+    },
+    {
+      "id": "ev_1780040781662_6zuq1",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:21.663Z"
+    },
+    {
+      "id": "ev_1780040781664_hxo2i",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:21.664Z"
+    },
+    {
+      "id": "ev_1780040782638_ycp99",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:22.638Z"
+    },
+    {
+      "id": "ev_1780040782640_lq6xd",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:22.640Z"
+    },
+    {
+      "id": "ev_1780040783654_a1qv0",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:23.654Z"
+    },
+    {
+      "id": "ev_1780040783656_tp5df",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:23.656Z"
+    },
+    {
+      "id": "ev_1780040784641_zd14w",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:24.641Z"
+    },
+    {
+      "id": "ev_1780040784644_27257",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:24.644Z"
+    },
+    {
+      "id": "ev_1780040785638_hym8a",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:25.638Z"
+    },
+    {
+      "id": "ev_1780040785640_pvv03",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:25.640Z"
+    },
+    {
+      "id": "ev_1780040786645_9133a",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:26.645Z"
+    },
+    {
+      "id": "ev_1780040786647_uswr5",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:26.647Z"
+    },
+    {
+      "id": "ev_1780040787639_gltu8",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:27.639Z"
+    },
+    {
+      "id": "ev_1780040787640_24cpx",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:27.640Z"
+    },
+    {
+      "id": "ev_1780040788688_7tap1",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:28.688Z"
+    },
+    {
+      "id": "ev_1780040788690_zlxgd",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:28.690Z"
+    },
+    {
+      "id": "ev_1780040789649_j7xv2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:29.649Z"
+    },
+    {
+      "id": "ev_1780040789652_ssjoa",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:29.652Z"
+    },
+    {
+      "id": "ev_1780040790654_omvmr",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:30.654Z"
+    },
+    {
+      "id": "ev_1780040790656_0iezs",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:30.656Z"
+    },
+    {
+      "id": "ev_1780040791642_b9x5q",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:31.642Z"
+    },
+    {
+      "id": "ev_1780040791644_yf54m",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:31.644Z"
+    },
+    {
+      "id": "ev_1780040792670_ybewp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:32.670Z"
+    },
+    {
+      "id": "ev_1780040792672_fj2vw",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:32.672Z"
+    },
+    {
+      "id": "ev_1780040793651_45avj",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:33.651Z"
+    },
+    {
+      "id": "ev_1780040793653_7g8yk",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:33.653Z"
+    },
+    {
+      "id": "ev_1780040794691_sewtz",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:34.691Z"
+    },
+    {
+      "id": "ev_1780040794693_in6kd",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:34.693Z"
+    },
+    {
+      "id": "ev_1780040795683_4jxdp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:35.683Z"
+    },
+    {
+      "id": "ev_1780040795685_jrf8x",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:35.685Z"
+    },
+    {
+      "id": "ev_1780040796652_0nszb",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:36.652Z"
+    },
+    {
+      "id": "ev_1780040796654_yedhv",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:36.654Z"
+    },
+    {
+      "id": "ev_1780040797699_1efdb",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:37.699Z"
+    },
+    {
+      "id": "ev_1780040797701_zqd7x",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:37.701Z"
+    },
+    {
+      "id": "ev_1780040798655_r4yk3",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:38.655Z"
+    },
+    {
+      "id": "ev_1780040798657_e3zrm",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:38.657Z"
+    },
+    {
+      "id": "ev_1780040799690_rb3wp",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:39.690Z"
+    },
+    {
+      "id": "ev_1780040799696_p3b57",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:39.696Z"
+    },
+    {
+      "id": "ev_1780040800677_svvx6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:40.677Z"
+    },
+    {
+      "id": "ev_1780040800682_2cr6k",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:40.682Z"
+    },
+    {
+      "id": "ev_1780040801654_yijxw",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:41.654Z"
+    },
+    {
+      "id": "ev_1780040801656_h2iqz",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:41.656Z"
+    },
+    {
+      "id": "ev_1780040802661_kot2x",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:42.661Z"
+    },
+    {
+      "id": "ev_1780040802663_myqu4",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:42.663Z"
+    },
+    {
+      "id": "ev_1780040803657_ir9a6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:43.657Z"
+    },
+    {
+      "id": "ev_1780040803659_xvni6",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:43.659Z"
+    },
+    {
+      "id": "ev_1780040805229_pin98",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:45.229Z"
+    },
+    {
+      "id": "ev_1780040805233_225u5",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:46:45.233Z"
+    },
+    {
+      "id": "ev_1780041116881_funw3",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:51:56.881Z"
+    },
+    {
+      "id": "ev_1780041116884_h1mzg",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:51:56.884Z"
+    },
+    {
+      "id": "ev_1780041130501_16big",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:52:10.501Z"
+    },
+    {
+      "id": "ev_1780041130503_u2du2",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "scan",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:52:10.503Z"
+    },
+    {
+      "id": "ev_1780041133405_p3uen",
+      "businessId": "biz_1780040730390_2pfrb",
+      "type": "click",
+      "templateId": "temp_1780040730395_c5xny",
+      "platform": "desktop",
+      "createdAt": "2026-05-29T07:52:13.405Z"
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": "fb_1",
+      "businessId": "biz_demo_1",
+      "customerName": "Rohan Sharma",
+      "customerContact": "+91 98765 43210",
+      "rating": 2,
+      "comments": "The food was delicious, but table service took more than 30 minutes. Hope you guys fix the speed!",
+      "createdAt": "2026-05-25T10:22:28.857Z",
+      "status": "pending"
+    },
+    {
+      "id": "fb_2",
+      "businessId": "biz_demo_1",
+      "customerName": "Sneha Patil",
+      "customerContact": "sneha.p@gmail.com",
+      "rating": 1,
+      "comments": "The air conditioning in the back corner was completely broken. It was too hot to enjoy our meal.",
+      "createdAt": "2026-05-22T10:22:28.857Z",
+      "status": "resolved"
+    }
+  ]
+}
